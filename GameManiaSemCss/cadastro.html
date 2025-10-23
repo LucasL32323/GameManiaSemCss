@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - GameMania</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="logo-titulo">
+      <img src="imgs/Logo4.png" alt="Logo GameMania">
+      <h1>GameMania</h1>
+      <img src="imgs/Logo3.png" alt="Logo GameMania2">
+    </div>
+    <nav>
+      <ul>
+       
+        <li><a href="pcgamer.html">PC Gamer</a></li>
+        <li><a href="hardware.html">Hardware</a></li>
+        <li><a href="computadores.html">Computadores</a></li>
+        <li><a href="perifericos.html">Periféricos</a></li>
+        <li><a href="escritorio.html">Escritório</a></li>
+        <li><a href="cadastro.html" class="active">Criar Conta</a></li>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section" style="text-align: center; padding: 40px;">
+    <h2>
+      <img src="imgs/cadastroimg.png" alt="Ícone de cadastro" style="width: 40px; vertical-align: middle; margin-right: 10px;">
+      Crie sua conta
+    </h2>
+
+    <form id="cadastroForm" style="max-width: 400px; margin: auto;">
+      <label for="nome">Nome completo:</label><br>
+      <input type="text" id="nome" name="nome" required><br><br>
+
+      <label for="email">E-mail:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="senha">Senha:</label><br>
+      <input type="password" id="senha" name="senha" required><br><br>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <p style="margin-top: 20px;">
+      Já tem uma conta? <a href="entreoucadastrese.html">Clique aqui para entrar</a>
+    </p>
+  </section>
+
+<footer id="contato">
+  <p>
+    <img src="imgs/Address.png" alt="Ícone endereço" style="width: 20px; vertical-align: middle; margin-right: 8px;">
+    Endereço: Av. Washington Luís, 105 - Vila Matias, Santos - SP
+  </p>
+  <p><img src="imgs/Telephone.png" alt="Icone telefone" style="width: 20px; vertical-align: middle; margin-right: 8px;"> (13) 9212-4291</p>
+  <p><img src="imgs/Copyright.png" alt="Icone copyright" width="17px" height="20px"> GameMania - 2025 - Todos os direitos reservados</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
